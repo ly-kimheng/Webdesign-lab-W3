@@ -1,0 +1,24 @@
+.wrapper{
+    height: 90vh;
+    display: grid;
+    gap: 10px;
+    grid-template-columns: repeat(3,1fr);
+    background-color: rgb(177, 172, 172);
+}
+.box{
+    background-color: blue;
+    color: aliceblue;
+    border-radius: 10px;
+    border: 1px solid black;
+    font-size: 3em;
+    
+}
+.a, .f{
+    grid-column: 1/4;
+}
+.b{
+    grid-row: 2/4;
+}
+.e{
+    grid-column: 2/4;
+}

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Account</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Create Account</h1>
+        <form action="/action_page.php">
+    <label for="fname">First name:</label><br>
+    <input type="text" id="fname" name="fname" placeholder="Enter your first name"><br><br>
+    <label for="lname">Last name:</label><br>
+    <input type="text" id="lname" name="lname" placeholder="Enter your last name"><br><br>
+    <label for="email">Email*</label><br>
+    <input type="text" id="email" name="email" placeholder="Enter your email"><br><br>
+    <label for="password">Password*</label><br>
+    <input type="text" id="password" name="password" placeholder="Enter your password"><br><br>
+    <label for="password">Confirm Password*</label><br>
+    <input type="text" id="confirm-password" name="confirm-password" placeholder="Enter your password again"><br><br>
+    <label for="gender">Gender:</label><br>
+    <label><input type="radio" name="gender" value="male">Male</label>
+    <label><input type="radio" name="gender" value="female">female</label><br><br>
+    <label for="hobbies">Hobbies:</label><br>
+    <label><input type="checkbox" name="hobbies" value="music"> Music</label>
+    <label><input type="checkbox" name="hobbies" value="sports"> Sports</label>
+    <label><input type="checkbox" name="hobbies" value="travel"> Travel</label>
+    <label><input type="checkbox" name="hobbies" value="movies"> Movies</label><br><br>
+    <label for="in">Source Of Income</label><br>
+    <select id="income-source">
+        <option value="employed">Employed</option>
+        <option value="student">Student</option>
+        <option value="freelance">Freelance</option>
+        <option value="unemployed">Unemployed</option>
+    </select><br><br>
+    <label for="income-range">Income</label>
+    <input type="range" id="income-range" min="0" max="100000" step="1000">
+    <span class="income-value" id="income-display">0K</span><br><br>
+    <label for="profile-picture">Upload Profile Picture</label>
+    <input type="file" id="profile-picture"><br><br>
+    <label for="age">Age</label><br>
+    <input type="number" id="age" value="18" min="1" max="150"><br><br>
+    <label for="bio">Bio</label><br>
+    <textarea id="bio" placeholder="Tell us about yourself..."></textarea>
+    </div>
+</body>
+</html>

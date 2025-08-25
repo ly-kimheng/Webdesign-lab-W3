@@ -1,0 +1,13 @@
+button{
+        background-color: white;
+        border-radius: 110px;
+        padding:10px;
+        margin: 2px;
+        display: flex;
+        justify-content: center;
+
+    }
+h1{
+    display: flex;
+    justify-content: center;
+}

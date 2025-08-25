@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Account</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background-color: #e0f2f1; /* Light teal background */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .form-container {
+            background-color: #f0fdfa; /* Very light teal/white */
+            padding: 30px 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+            max-width: 600px;
+            width: 100%;
+            border: 2px solid #26a69a; /* Teal border */
+        }
+
+        .form-container h1 {
+            text-align: center;
+            font-size: 2rem;
+            font-weight: 700;
+            color: #004d40; /* Dark teal */
+            margin-bottom: 30px;
+        }
+
+        .form-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 20px;
+        }
+
+        @media (min-width: 640px) {
+            .form-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .full-width {
+                grid-column: span 2;
+            }
+        }
+
+        .input-group {
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+
+        .input-group label {
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: #00695c; /* Teal */
+        }
+
+        .input-group input[type="text"],
+        .input-group input[type="email"],
+        .input-group input[type="password"],
+        .input-group input[type="number"],
+        .input-group select,
+        .input-group textarea {
+            width: 100%;
+            padding: 10px 12px;
+            border: 1px solid #b2dfdb; /* Light teal border */
+            border-radius: 8px;
+            font-size: 1rem;
+            color: #004d40;
+            background-color: #e0f2f1;
+            transition: all 0.3s ease;
+        }
+
+        .input-group input:focus,
+        .input-group select:focus,
+        .input-group textarea:focus {
+            outline: none;
+            border-color: #26a69a; /* Darker teal on focus */
+            box-shadow: 0 0 0 2px rgba(38, 166, 154, 0.4);
+        }
+
+        .input-group textarea {
+            resize: vertical;
+            min-height: 80px;
+        }
+
+        .radio-group,
+        .checkbox-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            align-items: center;
+        }
+
+        .radio-group label,
+        .checkbox-group label {
+            display: flex;
+            align-items: center;
+            font-size: 0.9rem;
+            font-weight: 500;
+            color: #00695c;
+            cursor: pointer;
+        }
+
+        .radio-group input[type="radio"],
+        .checkbox-group input[type="checkbox"] {
+            margin-right: 5px;
+            accent-color: #26a69a; /* Use this for modern browser styling */
+        }
+
+        .range-container {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .range-container input[type="range"] {
+            -webkit-appearance: none;
+            width: 100%;
+            height: 8px;
+            background: #b2dfdb;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .range-container input[type="range"]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            height: 20px;
+            width: 20px;
+            border-radius: 50%;
+            background: #26a69a;
+            cursor: pointer;
+            box-shadow: 0 0 2px rgba(0, 0, 0, 0.2);
+            transition: background 0.3s ease;
+        }
+
+        .range-container .income-value {
+            font-weight: bold;
+            color: #26a69a;
+            background: #e0f2f1;
+            padding: 5px 10px;
+            border-radius: 5px;
+            white-space: nowrap;
+        }
+
+        .file-upload-group {
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .create-button {
+            grid-column: span 2;
+            padding: 15px;
+            background-color: #26a69a; /* Teal */
+            color: white;
+            border: none;
+            border-radius: 10px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .create-button:hover {
+            background-color: #00897b; /* Darker teal on hover */
+            transform: translateY(-2px);
+            box-shadow: 0 6px 8px rgba(0, 0, 0, 0.15);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="form-container">
+        <h1>Create Account</h1>
+        <form action="#" method="post">
+            <div class="form-grid">
+                <!-- First Name -->
+                <div class="input-group">
+                    <label for="first-name">First name *</label>
+                    <input type="text" id="first-name" placeholder="enter your first name" required>
+                </div>
+                <!-- Last Name -->
+                <div class="input-group">
+                    <label for="last-name">Last name *</label>
+                    <input type="text" id="last-name" placeholder="enter your last name" required>
+                </div>
+
+                <!-- Email -->
+                <div class="input-group full-width">
+                    <label for="email">Email *</label>
+                    <input type="email" id="email" placeholder="enter your email" required>
+                </div>
+
+                <!-- Password -->
+                <div class="input-group">
+                    <label for="password">Password *</label>
+                    <input type="password" id="password" placeholder="enter your password" required>
+                </div>
+                <!-- Confirm Password -->
+                <div class="input-group">
+                    <label for="confirm-password">Confirm Password *</label>
+                    <input type="password" id="confirm-password" placeholder="enter your password again" required>
+                </div>
+                
+                <!-- Gender -->
+                <div class="input-group full-width">
+                    <label>Gender:</label>
+                    <div class="radio-group">
+                        <label><input type="radio" name="gender" value="male"> Male</label>
+                        <label><input type="radio" name="gender" value="female"> Female</label>
+                    </div>
+                </div>
+
+                <!-- Hobbies -->
+                <div class="input-group full-width">
+                    <label>Hobbies:</label>
+                    <div class="checkbox-group">
+                        <label><input type="checkbox" name="hobbies" value="music"> Music</label>
+                        <label><input type="checkbox" name="hobbies" value="sports"> Sports</label>
+                        <label><input type="checkbox" name="hobbies" value="travel"> Travel</label>
+                        <label><input type="checkbox" name="hobbies" value="movies"> Movies</label>
+                    </div>
+                </div>
+
+                <!-- Source of Income -->
+                <div class="input-group">
+                    <label for="income-source">Source of Income</label>
+                    <select id="income-source">
+                        <option value="employed">Employed</option>
+                        <option value="student">Student</option>
+                        <option value="freelance">Freelance</option>
+                        <option value="unemployed">Unemployed</option>
+                    </select>
+                </div>
+
+                <!-- Income Slider & Age -->
+                <div class="input-group">
+                    <label for="income-range">Income</label>
+                    <div class="range-container">
+                        <input type="range" id="income-range" min="0" max="100000" step="1000">
+                        <span class="income-value" id="income-display">0K</span>
+                    </div>
+                    <label for="age">Age</label>
+                    <input type="number" id="age" value="18" min="1" max="150">
+                </div>
+                
+                <!-- Profile Picture Upload -->
+                <div class="input-group full-width file-upload-group">
+                    <label for="profile-picture">Upload Profile Picture</label>
+                    <input type="file" id="profile-picture">
+                </div>
+
+                <!-- Bio -->
+                <div class="input-group full-width">
+                    <label for="bio">Bio</label>
+                    <textarea id="bio" placeholder="Tell us about yourself..."></textarea>
+                </div>
+
+            </div>
+            
+            <button type="submit" class="create-button">Create</button>
+        </form>
+    </div>
+
+    <script>
+        // Update income slider value display
+        const incomeRange = document.getElementById('income-range');
+        const incomeDisplay = document.getElementById('income-display');
+
+        incomeRange.addEventListener('input', function() {
+            const valueInK = this.value / 1000;
+            incomeDisplay.textContent = `${valueInK}K`;
+        });
+    </script>
+</body>
+</html>
